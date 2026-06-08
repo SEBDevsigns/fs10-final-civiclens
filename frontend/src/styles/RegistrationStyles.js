@@ -1,0 +1,41 @@
+// Basic inline styles for layout purposes
+const styles = {
+    container: {
+        maxWidth: "400px",
+        margin: "50px auto",
+        padding: "20px",
+        border: "1px solid #ccc",
+        borderRadius: "8px",
+        fontFamily: "Arial, sans-serif",
+    },
+    form: { display: "flex", flexDirection: "column" },
+    inputGroup: { marginBottom: "15px", display: "flex", flexDirection: "column" },
+    passwordWrapper: { position: "relative", display: "flex" },
+    input: {
+        padding: "10px",
+        fontSize: "16px",
+        borderRadius: "4px",
+        border: "1px solid #ccc",
+        flex: 1,
+    },
+    toggleBtn: {
+        padding: "10px",
+        fontSize: "14px",
+        cursor: "pointer",
+        marginLeft: "5px",
+        backgroundColor: "#f0f0f0",
+        border: "1px solid #ccc",
+        borderRadius: "4px",
+    },
+    submitBtn: {
+        padding: "12px",
+        fontSize: "16px",
+        color: "#fff",
+        backgroundColor: "#007BFF",
+        border: "none",
+        borderRadius: "4px",
+        cursor: "pointer",
+        marginTop: "10px",
+    },
+    error: { color: "red", fontSize: "12px", marginTop: "5px" },
+};

@@ -1,0 +1,11 @@
+/node_modules
+/backend/node_modules
+/frontend/node_modules
+
+/src-old-keep
+
+/frontend/README.md
+
+.env
+frontend.code-workspace
+test.ec2.text

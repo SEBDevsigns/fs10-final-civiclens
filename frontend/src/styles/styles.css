@@ -1,0 +1,155 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #f4f7fb;
+  color: #112b69;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0;}
+
+body { min-width: 320px; }
+
+a { color: #2454d6; text-decoration: none; }
+a:hover { text-decoration: underline; }
+button, .button {
+  border: 0;
+  border-radius: 10px;
+  background: #2454d6;
+  color: white;
+  padding: 0.75rem 1rem;
+  cursor: pointer;
+  font-weight: 700;
+  display: inline-block;
+  font-size: 1.25rem;
+}
+
+
+button:hover, .button:hover { opacity: 0.9; text-decoration: none; }
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 6vw;
+  background: white;
+  border-bottom: 1px solid #dfe6f3;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.brand { font-size: 2.15rem; font-weight: 900; color: #172033; }
+.navbar nav { display: flex; align-items: center; flex-wrap: wrap; gap: 1.75rem; }
+.navbar nav a.active { font-weight: 800; }
+.welcome { color: #4f4e60; font-size: 0.9rem; font-weight: 300; margin-right: -0.75rem;}
+.logoutBtn { font-size: 1.15rem;}
+.containerAllIssues { max-width: 1300px; margin: 0 auto; padding: 2rem 6vw; }
+
+.container { max-width: 1100px; margin: 0 auto; padding: 2rem 6vw; }
+.container h1{
+  margin-bottom: 1.2rem;
+}
+.narrow { max-width: 760px; }
+.login-page { min-height: calc(100vh - 74px); display: grid; place-items: center; padding: 2rem; }
+.reg-page { min-height: calc(100vh - 74px); display: grid; place-items: center; padding: 2rem; }
+.card {
+  background: white;
+  border: 1px solid #dfe6f3;
+  border-radius: 18px;
+  padding: 1.25rem;
+  box-shadow: 0 20px 30px rgba(35, 52, 89, 0.06);
+}
+.page-header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1rem; }
+.page-header .issueListControls{ display: flex; flex-flow: row nowrap; gap: 1rem;  }
+.page-header .issueListControls .resetFilter {background-color: red;}
+.grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 1rem; }
+.issue-card h2 { margin-top: 0; font-size: 1.1rem; }
+.badges { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0; }
+.badges span { background: #eef3ff; color: #2454d6; padding: 0.35rem 0.6rem; border-radius: 999px; font-size: 0.85rem; font-weight: 700; }
+.meta { color: #647089; font-size: 0.92rem; }
+.actions { 
+         display: flex; 
+         align-items: center; 
+         gap: 0.5rem; 
+         flex-wrap: wrap; 
+         margin-top: 1rem; 
+        }
+    
+
+.actions button {font-size: 0.9rem; flex-basis: 40%; }
+.actions button.delBtn {  background: #dc2626; }
+.actions button.editBtn {background: hsl(48, 71%, 62%);}
+
+.form { width: 100%; max-width: 520px; display: grid; gap: 1rem; }
+.form label { display: grid; gap: 0.75rem; font-weight: 700; }
+.form .inputCustom {display: grid; gap: 0.75rem; font-weight: 700; }
+.showPassInput{
+
+  display: flex;
+  flex-flow: row nowrap;
+
+}
+
+input, textarea, select {
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 0.8rem;
+  font: inherit;
+  background: white;
+  margin-top: 0.5rem;
+}
+
+.voteInput{
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: center;
+  
+  gap: 1.5rem;
+
+}
+
+/* .voteInput label{
+  display: block;
+} */
+
+.voteInput button{
+  padding: 0 3.5rem;
+  font-size: 1.75rem;
+}
+
+input[type="number"]{
+  --moz-appearance: textfield;
+  appearance: textfield;
+  
+}
+
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button
+{
+  --webkit-appearance: none;
+  margin: 0;
+}
+
+.voteInput input[type="number"]{
+  width: 15%;
+}
+
+textarea { min-height: 140px; resize: vertical; }
+.error { background: #fee2e2; color: #991b1b; padding: 0.8rem; border-radius: 10px; }
+.filters { 
+         display: flex; 
+         gap: 1rem; 
+         
+        }
+.filters > .selectList{
+  flex-basis: 50%; 
+}
+.detail p { line-height: 1.6; }
+
+@media (max-width: 800px) {
+  .navbar { align-items: flex-start; flex-direction: column; }
+  .grid { grid-template-columns: 1fr; }
+  .page-header { align-items: flex-start; flex-direction: column; }
+  .filters { flex-direction: column; }
+}
